@@ -7,3 +7,7 @@ Smiley Player Trader was created by Mrcomputer1 for [smileycreations15](https://
 4. If you want, you can set another item too with `/spt setcost2 <id>`
 5. Enable the product in the list with `/spt enable <id>`
 6. To trade with someone, right click them.
+
+# Building
+1. You require Spigot 1.15 to be built on your computer before you can build this.
+2. Type `mvn package` to build.
