@@ -32,6 +32,12 @@ checkForUpdates: true
 
 # Enables/Disables the GUI Manager
 useGuiManager: true
+
+# Automatically toggle off while in combat
+autoCombatLock:
+  enabled: true # Enables/Disables auto combat toggling
+  combatLockLength: 30 # Combat lock length (in seconds)
+  neverShowNotice: false # Enables/Disables the toggle notice (if this is false, the players can choose for themselves)
 ```
 
 ## `disabledWorlds`
@@ -126,6 +132,26 @@ Should the plugin check for updates?
 **Type:** `boolean`
 
 Enables/disables the GUI product manager
+
+## `autoCombatLock`
+**Type:** `configuration section`
+
+Settings relating to the auto combat lock system.
+
+### `enabled`
+**Type:** `boolean`
+
+Enables/disables auto combat locking
+
+### `combatLockLength`
+**Type:** `int`
+
+Controls how many seconds you are locked for.
+
+### `neverShowNotice`
+**Type:** `boolean`
+
+Should the notice informing the player that combat locking was enabled and how to disable it early be shown? This message is only shown to the player once.
 
 # `languages/`
 This folder contains all the translations for the plugin. The translation files are JSON files. They contain a key (the English version of the text contained in the code) and a value (the translated text).
