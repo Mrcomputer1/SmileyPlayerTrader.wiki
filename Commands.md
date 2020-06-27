@@ -10,3 +10,5 @@
 | /spt enable <id> | Enable the product |
 | /spt disable <id> | Disable the product |
 | /spt version | Version Information |
+| /spt toggle | Turn off right click trading |
+| /spt releasecombatlock | Turn off the combat lock early |
