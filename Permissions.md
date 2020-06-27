@@ -2,6 +2,7 @@
 | --------------- | ------- | ------- |
 | smileyplayertrader.* | - | All permissions |
 | smileyplayertrader.trade | Everyone | Able to trade |
+| smileyplayertrader.trade.remote | Everyone | Able to trade using `/spt trade` command |
 | smileyplayertrader.merchant | Everyone | Able to be traded with |
 | smileyplayertrader.command | Everyone | Access to the /spt command |
 | smileyplayertrader.others | OP | Able to adjust products of others |
