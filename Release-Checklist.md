@@ -1,0 +1,90 @@
+**Note: This page is only really useful if you are one of the core developers of SmileyPlayerTrader (Mrcomputer1 and Semisol).**
+
+1. Commit changes to `master` branch or merge a pull request into `master` with the commits.
+2. Set the version number and remove `-SNAPSHOT` in `pom.xml`
+3. Create a release on GitHub in the way specified [here](#github-release).
+4. Re-add `-SNAPSHOT` to the version number in `pom.xml`.
+5. Lock the previous release discussion in the GitHub discussions section.
+6. Add the supported versions as labels to the current release's discussion.
+7. Upload the release to BukkitDev in the way specified [here](#bukkitdev-release).
+8. If you are Mrcomputer1, upload the release to SpigotMC in the way specified [here](#spigotmc-release), or if you are not Mrcomputer1, message him on Discord.
+9. Update `versions.json` in the `gh-pages` branch.
+10. Post in `#releases` and, optionally, `#announcements` on Discord in the way specified [here](#discord-release).
+11. If any I18N string changes were made, update the localization section on BukkitDev.
+12. Update any wiki pages that might have become outdated.
+13. Once the BukkitDev update is approved, react :bukkit: on the release message on Discord.
+
+# GitHub Release
+| Setting | Value |
+|---------|-------|
+| Tag: | v[version number] |
+| Title: | Smiley Player Trader Release [version number] |
+| Create a discussion for this release: | Yes |
+
+Upload the JAR to the release.
+
+## GitHub Change Log Format
+```markdown
+# Change Log
+* a change (#123)
+* another change
+
+<!-- Only include this section when the configuration file has changed. -->
+# Updating Config
+**Option 1:** Look at [config.yml](config.yml) and set the settings you want in your config.yml.
+**Option 2:** Rename your config.yml and restart/reload your server and then re-apply your settings to the new config.yml and restart/reload the server again to apply them.
+```
+
+# BukkitDev Release
+| Setting | Value |
+|---------|-------|
+| Display Name: | Smiley Player Trader Version [version number] |
+| Release Type: | Release |
+| Supported Bukkit Versions: | The Minecraft versions supported by the plugin, currently 1.17, 1.16 and 1.15. |
+
+## BukkitDev Change Log
+```html
+<h2>Change Log</h2>
+<ul>
+<li>a change (<a href="https://github.com/Mrcomputer1/SmileyPlayerTrader/issues/123">#123</a>)</li>
+<li>another change</li>
+</ul>
+
+<!-- Only include this section when the configuration file has changed. -->
+<h2><strong>Updating Config</strong></h2>
+<p><strong>Option 1:&nbsp;</strong>Look at <a href="https://github.com/Mrcomputer1/SmileyPlayerTrader/blob/v[version number]/src/main/resources/config.yml" rel="nofollow">config.yml</a> and set the settings you want in your config.yml.</p>
+<p><strong>Option 2:&nbsp;</strong>Rename your config.yml and restart/reload your server and then re-apply your settings to the new config.yml and restart/reload the server again to apply them.</p>
+```
+
+# SpigotMC Release
+| Setting | Value |
+|---------|-------|
+| Version String: | [version number] |
+| Update Title: | Smiley Player Trader Version [version number] |
+
+## SpigotMC Change Log
+```bbcode
+[SIZE=6][B]Change Log[/B][/SIZE]
+[LIST]
+[*]a change ([URL='https://github.com/Mrcomputer1/SmileyPlayerTrader/blob/[version number]/issues/123']#123[/URL]
+[*]another change
+[/LIST]
+[SIZE=6][B]Updating Config[/B][/SIZE]
+[B]Option 1:[/B] Look at [URL='https://github.com/Mrcomputer1/SmileyPlayerTrader/blob/v[version number]/src/main/resources/config.yml']config.yml[/URL] and set the settings you want in your config.yml.
+[B]Option 2:[/B] Rename your config.yml and restart/reload your server and then re-apply your settings to the new config.yml and restart/reload the server again to apply them.
+```
+
+# Discord Release
+
+## `#releases`
+```markdown
+[version number], JAR downloaded at: https://github.com/Mrcomputer1/SmileyPlayerTrader/releases/download/v[version number]/SmileyPlayerTrader-[version number].jar
+```
+
+## `#announcements`
+```markdown
+[a message]
+
+**Full Change Log:** https://github.com/Mrcomputer1/SmileyPlayerTrader/releases/tag/v[version number]
+**Download:** See #releases
+```
