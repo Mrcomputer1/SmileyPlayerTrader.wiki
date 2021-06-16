@@ -14,3 +14,4 @@
 | /spt toggle | Turn off right click trading |
 | /spt releasecombatlock | Turn off the combat lock early |
 | /spt discount <id> [amount] | Sets the discount of a product |
+| /spt openguifor <username> | Opens the GUI for a user |
