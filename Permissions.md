@@ -7,3 +7,4 @@
 | smileyplayertrader.command | Everyone | Access to the /spt command |
 | smileyplayertrader.others | OP | Able to adjust products of others |
 | smileyplayertrader.admin | OP | Update checker |
+| smileyplayertrader.guiothers | OP | Access to `/spt openguifor` |
