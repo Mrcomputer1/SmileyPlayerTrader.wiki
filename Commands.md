@@ -8,7 +8,7 @@
 | /spt setcost2 &lt;id&gt; [material] [count] | Set the second cost item, hold the item or set the material and count |
 | /spt setproduct &lt;id&gt [material] [count] | Set the product item, hold the item or set the material and count |
 | /spt enable &lt;id&gt; | Enable the product |
-| /spt disable &ltid&gt; | Disable the product |
+| /spt disable &lt;id&gt; | Disable the product |
 | /spt hide &lt;id&gt; | Hide the product |
 | /spt version | Version Information |
 | /spt toggle | Turn off right click trading |
