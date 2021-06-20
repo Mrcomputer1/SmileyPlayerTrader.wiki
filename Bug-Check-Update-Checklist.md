@@ -4,7 +4,7 @@
   - Optional: Mark all potential releases with the bug if you are not sure, only recommended with severe glitches.
 2. Generate a random ID
 3. Update bugs.json `bugs` with:
-```json
+```js
 "id": {
   "link": "GH issue or other",
   "disable": false, // only for critical,
