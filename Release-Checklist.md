@@ -8,11 +8,12 @@
 6. Add the supported versions as labels to the current release's discussion.
 7. Upload the release to BukkitDev in the way specified [here](#bukkitdev-release).
 8. If you are Mrcomputer1, upload the release to SpigotMC in the way specified [here](#spigotmc-release), or if you are not Mrcomputer1, message him on Discord.
-9. Update `versions.json` & `bugs.json` in the `gh-pages` branch.
-10. Post in `#releases` and, optionally, `#announcements` on Discord in the way specified [here](#discord-release).
-11. If any I18N string changes were made, update the localization section on BukkitDev.
-12. Update any wiki pages that might have become outdated.
-13. Once the BukkitDev update is approved, react :bukkit: on the release message on Discord.
+9. Update `versions.json` in the `gh-pages` branch.
+10. Update `bugs.json` in the `gh-pages` branch, if applicable.
+11. Post in `#releases` and, optionally, `#announcements` on Discord in the way specified [here](#discord-release).
+12. If any I18N string changes were made, update the localization section on BukkitDev.
+13. Update any wiki pages that might have become outdated.
+14. Once the BukkitDev update is approved, react :bukkit: on the release message on Discord.
 
 # GitHub Release
 | Setting | Value |
