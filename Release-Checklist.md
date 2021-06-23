@@ -99,12 +99,12 @@ _Don't forget to make a backup of your config!_
 
 ## `#releases`
 ```markdown
-<@857206272105250828> - [version number], JAR downloaded at: https://github.com/Mrcomputer1/SmileyPlayerTrader/releases/download/v[version number]/SmileyPlayerTrader-[version number].jar
+<@&857206272105250828> - [version number], JAR downloaded at: https://github.com/Mrcomputer1/SmileyPlayerTrader/releases/download/v[version number]/SmileyPlayerTrader-[version number].jar
 ```
 
 ## `#announcements`
 ```markdown
-<@857206120099479562>
+<@&857206120099479562>
 
 [a message]
 
