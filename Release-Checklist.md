@@ -30,8 +30,15 @@ Upload the JAR to the release.
 * a change (#123)
 * another change
 
+
+<!-- Below for normal updates only -->
+**Note: We recommend backing up your SPT database and configuration file, just in case. While it is unlikely something will go wrong, it is always a good idea to have backup.**
+<!-- Below for database changing updates only -->
+**Note: We recommended backing up your SPT database and configuration file, just in case. This version makes changes to the structure of the SPT database, if something unexpected, such as a power outage or server crash occurs, the database could be left in an inconsistent or corrupted state.**
+
 <!-- Only include this section when the configuration file has changed. -->
 # Updating Config
+_Don't forget to make a backup of your config!_
 **Option 1:** Look at [config.yml](config.yml) and set the settings you want in your config.yml.
 **Option 2:** Rename your config.yml and restart/reload your server and then re-apply your settings to the new config.yml and restart/reload the server again to apply them.
 ```
@@ -51,7 +58,13 @@ Upload the JAR to the release.
 <li>another change</li>
 </ul>
 
+<!-- Below for normal updates only -->
+<strong>Note: We recommend backing up your SPT database and configuration file, just in case. While it is unlikely something will go wrong, it is always a good idea to have backup.</strong>
+<!-- Below for database changing updates only -->
+<strong>Note: We recommended backing up your SPT database and configuration file, just in case. This version makes changes to the structure of the SPT database, if something unexpected, such as a power outage or server crash occurs, the database could be left in an inconsistent or corrupted state.</strong>
+
 <!-- Only include this section when the configuration file has changed. -->
+<em>Don't forget to make a backup of your config!</em>
 <h2><strong>Updating Config</strong></h2>
 <p><strong>Option 1:&nbsp;</strong>Look at <a href="https://github.com/Mrcomputer1/SmileyPlayerTrader/blob/v[version number]/src/main/resources/config.yml" rel="nofollow">config.yml</a> and set the settings you want in your config.yml.</p>
 <p><strong>Option 2:&nbsp;</strong>Rename your config.yml and restart/reload your server and then re-apply your settings to the new config.yml and restart/reload the server again to apply them.</p>
@@ -70,7 +83,14 @@ Upload the JAR to the release.
 [*]a change ([URL='https://github.com/Mrcomputer1/SmileyPlayerTrader/blob/[version number]/issues/123']#123[/URL]
 [*]another change
 [/LIST]
+
+<!-- Below for normal updates only -->
+[B]Note: We recommend backing up your SPT database and configuration file, just in case. While it is unlikely something will go wrong, it is always a good idea to have backup.[/B]
+<!-- Below for database changing updates only -->
+[B]Note: We recommended backing up your SPT database and configuration file, just in case. This version makes changes to the structure of the SPT database, if something unexpected, such as a power outage or server crash occurs, the database could be left in an inconsistent or corrupted state.[/B]
+
 [SIZE=6][B]Updating Config[/B][/SIZE]
+[I]Don't forget to make a backup of your config![/I]
 [B]Option 1:[/B] Look at [URL='https://github.com/Mrcomputer1/SmileyPlayerTrader/blob/v[version number]/src/main/resources/config.yml']config.yml[/URL] and set the settings you want in your config.yml.
 [B]Option 2:[/B] Rename your config.yml and restart/reload your server and then re-apply your settings to the new config.yml and restart/reload the server again to apply them.
 ```
@@ -79,11 +99,13 @@ Upload the JAR to the release.
 
 ## `#releases`
 ```markdown
-[version number], JAR downloaded at: https://github.com/Mrcomputer1/SmileyPlayerTrader/releases/download/v[version number]/SmileyPlayerTrader-[version number].jar
+<@857206272105250828> - [version number], JAR downloaded at: https://github.com/Mrcomputer1/SmileyPlayerTrader/releases/download/v[version number]/SmileyPlayerTrader-[version number].jar
 ```
 
 ## `#announcements`
 ```markdown
+<@857206120099479562>
+
 [a message]
 
 **Full Change Log:** https://github.com/Mrcomputer1/SmileyPlayerTrader/releases/tag/v[version number]
