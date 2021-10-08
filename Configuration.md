@@ -2,6 +2,9 @@
 This is the main configuration file of the plugin.
 
 ```yaml
+# Smiley Player Trader Configuration
+# Configuration Documentation: https://github.com/Mrcomputer1/SmileyPlayerTrader/wiki/Configuration
+
 # A list of worlds where you cannot trade with players.
 disabledWorlds: []
 
@@ -38,6 +41,47 @@ autoCombatLock:
   enabled: true # Enables/Disables auto combat toggling
   combatLockLength: 30 # Combat lock length (in seconds)
   neverShowNotice: false # Enables/Disables the toggle notice (if this is false, the players can choose for themselves)
+
+# Configure items in the quick selection on the Set Cost screen. You can have up to 6 items.
+priceQuickSelection:
+  - type: EMERALD
+  - type: IRON_INGOT
+  - type: COPPER_INGOT
+  - type: GOLD_INGOT
+  - type: DIAMOND
+  - type: NETHERITE_INGOT
+
+# Configure items in the extended price selector menu on the Set Cost screen.
+priceSelectorMenu:
+  # Configure items that should be automatically added to the "All", "Blocks" and "Items" list
+  automaticAdd:
+    vanilla: true
+  # Automatically added vanilla items that should not be shown, defaults to /give-only items.
+  hiddenItems:
+    - BARRIER
+    - COMMAND_BLOCK
+    - REPEATING_COMMAND_BLOCK
+    - CHAIN_COMMAND_BLOCK
+    - DEBUG_STICK
+    - COMMAND_BLOCK_MINECART
+    - SPAWNER
+    - STRUCTURE_BLOCK
+    - STRUCTURE_VOID
+    - DRAGON_EGG
+    - KNOWLEDGE_BOOK
+    - JIGSAW
+    - LIGHT_BLOCK
+    - SUSPICIOUS_STEW
+  # Additional items that should be added to the main list
+  extraItems: []
+  # Items that should be in the featured list (by default, the same as the price quick selection)
+  featuredItems:
+    - type: EMERALD
+    - type: IRON_INGOT
+    - type: COPPER_INGOT
+    - type: GOLD_INGOT
+    - type: DIAMOND
+    - type: NETHERITE_INGOT
 ```
 
 ## `disabledWorlds`
@@ -152,6 +196,56 @@ Controls how many seconds you are locked for.
 **Type:** `boolean`
 
 Should the notice informing the player that combat locking was enabled and how to disable it early be shown? This message is only shown to the player once.
+
+## `priceQuickSelection`
+**Type:** `list of configuration sections`
+
+List of items on the price quick selection row.
+
+### `type`
+**Type:** `Bukkit Material Type`
+
+The type of the item.
+
+## `priceSelectorMenu`
+**Type:** `configuration section`
+
+Configure the More Items... menu on the price quick selection row.
+
+### `automaticAdd`
+**Type:** `boolean`
+
+Configure items that should be automatically added to the main lists (All, Blocks, Items) of the menu.
+
+#### `vanilla`
+**Type:** `boolean`
+
+Add vanilla items.
+
+### `hiddenItems`
+**Type:** `list of Bukkit Material Types`
+
+List of vanilla items that should not be automatically added to the list.
+
+### `extraItems`
+**Type:** `list of configuration sections`
+
+Additional items to add to the main lists.
+
+#### `type`
+**Type:** `Bukkit Material Type`
+
+The type of the item.
+
+### `featuredItems`
+**Type:** `list of configuration sections`
+
+List of items to display on the Featured tab.
+
+#### `type`
+**Type:** `Bukkit Material Type`
+
+The type of the item.
 
 # `languages/`
 This folder contains all the translations for the plugin. The translation files are JSON files. They contain a key (the English version of the text contained in the code) and a value (the translated text).
