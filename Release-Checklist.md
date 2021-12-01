@@ -34,7 +34,7 @@ Upload the JAR to the release.
 <!-- Below for normal updates only -->
 **Note: We recommend backing up your SPT database and configuration file, just in case. While it is unlikely something will go wrong, it is always a good idea to have backup.**
 <!-- Below for database changing updates only -->
-**Note: We recommended backing up your SPT database and configuration file, just in case. This version makes changes to the structure of the SPT database, if something unexpected, such as a power outage or server crash occurs, the database could be left in an inconsistent or corrupted state.**
+**Note: We recommend backing up your SPT database and configuration file, just in case. This version makes changes to the structure of the SPT database, if something unexpected, such as a power outage or server crash occurs, the database could be left in an inconsistent or corrupted state.**
 
 <!-- Only include this section when the configuration file has changed. -->
 # Updating Config
@@ -61,7 +61,7 @@ _Don't forget to make a backup of your config!_
 <!-- Below for normal updates only -->
 <strong>Note: We recommend backing up your SPT database and configuration file, just in case. While it is unlikely something will go wrong, it is always a good idea to have backup.</strong>
 <!-- Below for database changing updates only -->
-<strong>Note: We recommended backing up your SPT database and configuration file, just in case. This version makes changes to the structure of the SPT database, if something unexpected, such as a power outage or server crash occurs, the database could be left in an inconsistent or corrupted state.</strong>
+<strong>Note: We recommend backing up your SPT database and configuration file, just in case. This version makes changes to the structure of the SPT database, if something unexpected, such as a power outage or server crash occurs, the database could be left in an inconsistent or corrupted state.</strong>
 
 <!-- Only include this section when the configuration file has changed. -->
 <em>Don't forget to make a backup of your config!</em>
@@ -87,7 +87,7 @@ _Don't forget to make a backup of your config!_
 <!-- Below for normal updates only -->
 [B]Note: We recommend backing up your SPT database and configuration file, just in case. While it is unlikely something will go wrong, it is always a good idea to have backup.[/B]
 <!-- Below for database changing updates only -->
-[B]Note: We recommended backing up your SPT database and configuration file, just in case. This version makes changes to the structure of the SPT database, if something unexpected, such as a power outage or server crash occurs, the database could be left in an inconsistent or corrupted state.[/B]
+[B]Note: We recommend backing up your SPT database and configuration file, just in case. This version makes changes to the structure of the SPT database, if something unexpected, such as a power outage or server crash occurs, the database could be left in an inconsistent or corrupted state.[/B]
 
 [SIZE=6][B]Updating Config[/B][/SIZE]
 [I]Don't forget to make a backup of your config![/I]
