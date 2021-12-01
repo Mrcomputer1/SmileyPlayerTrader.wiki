@@ -48,7 +48,7 @@ _Don't forget to make a backup of your config!_
 |---------|-------|
 | Display Name: | Smiley Player Trader Version [version number] |
 | Release Type: | Release |
-| Supported Bukkit Versions: | The Minecraft versions supported by the plugin, currently 1.17, 1.16 and 1.15. |
+| Supported Bukkit Versions: | The Minecraft versions supported by the plugin, currently 1.18, 1.17, 1.16 and 1.15. |
 
 ## BukkitDev Change Log
 ```html
