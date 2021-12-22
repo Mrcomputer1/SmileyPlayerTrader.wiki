@@ -39,7 +39,7 @@ Upload the JAR to the release.
 <!-- Only include this section when the configuration file has changed. -->
 # Updating Config
 _Don't forget to make a backup of your config!_
-**Option 1:** Look at [config.yml](config.yml) and set the settings you want in your config.yml.
+**Option 1:** Look at [config.yml](src/main/resources/config.yml) and set the settings you want in your config.yml.
 **Option 2:** Rename your config.yml and restart/reload your server and then re-apply your settings to the new config.yml and restart/reload the server again to apply them.
 ```
 
@@ -99,15 +99,15 @@ _Don't forget to make a backup of your config!_
 
 ## `#releases`
 ```markdown
-<@&857206272105250828> - [version number], JAR downloaded at: https://github.com/Mrcomputer1/SmileyPlayerTrader/releases/download/v[version number]/SmileyPlayerTrader-[version number].jar
-```
-
-## `#announcements`
-```markdown
-<@&857206120099479562>
+<@&857206272105250828>
 
 [a message]
 
 **Full Change Log:** https://github.com/Mrcomputer1/SmileyPlayerTrader/releases/tag/v[version number]
-**Download:** See #releases
+**Download:** https://github.com/Mrcomputer1/SmileyPlayerTrader/releases/download/v[version number]/SmileyPlayerTrader-[version number].jar
+```
+
+## `#announcements` (only for new Minecraft versions, major bugs (such as, duplication glitches and item loss bugs) and larger new features)
+```markdown
+<@&857206120099479562> [a message]
 ```
