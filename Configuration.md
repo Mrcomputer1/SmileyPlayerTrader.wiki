@@ -36,6 +36,9 @@ checkForUpdates: true
 # Enables/Disables the GUI Manager
 useGuiManager: true
 
+# If true, you will not be able to trade with players by right-clicking them, you will only be able to use /spt trade.
+disableRightClickTrading: false
+
 # Automatically toggle off while in combat
 autoCombatLock:
   enabled: true # Enables/Disables auto combat toggling
@@ -70,8 +73,16 @@ priceSelectorMenu:
     - DRAGON_EGG
     - KNOWLEDGE_BOOK
     - JIGSAW
-    - LIGHT_BLOCK
+    - LIGHT
     - SUSPICIOUS_STEW
+    - POTION
+    - SPLASH_POTION
+    - LINGERING_POTION
+    - TIPPED_ARROW
+    - ENCHANTED_BOOK
+    - WRITTEN_BOOK
+    - FILLED_MAP
+    - "%SPAWN_EGGS%" # All spawn eggs.
   # Additional items that should be added to the main list
   extraItems: []
   # Items that should be in the featured list (by default, the same as the price quick selection)
@@ -175,7 +186,12 @@ Should the plugin check for updates?
 ## `useGuiManager`
 **Type:** `boolean`
 
-Enables/disables the GUI product manager
+Enables/disables the GUI product manager.
+
+## `disableRightClickTrading`
+**Type:** `boolean`
+
+If true, players will not be able to trade with players by right-clicking them and only be able to use /spt trade.
 
 ## `autoCombatLock`
 **Type:** `configuration section`
@@ -225,7 +241,7 @@ Add vanilla items.
 ### `hiddenItems`
 **Type:** `list of Bukkit Material Types`
 
-List of vanilla items that should not be automatically added to the list.
+List of vanilla items that should not be automatically added to the list. `%SPAWN_EGGS%` will be expanded into all spawn eggs.
 
 ### `extraItems`
 **Type:** `list of configuration sections`
