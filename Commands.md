@@ -20,4 +20,4 @@
 | /spt deposit &lt;id&gt; | Deposits the item you are holding in your hand into item storage for a product |
 | /spt withdraw &lt;id&gt; [limit] | Withdraws at most _limit_ of a product's item storage |
 | /spt collect [id] | Collect all or just a specific product's earnings |
-| /spt hidewhenout &lt;id&gt; &lt;yes|no|true|false&gt; | If the item should be hidden when out of stock or shown as out of stock |
+| /spt hidewhenout &lt;id&gt; &lt;yes\|no\|true\|false&gt; | If the item should be hidden when out of stock or shown as out of stock |
