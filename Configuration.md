@@ -12,6 +12,7 @@ disabledWorlds: []
 stockLocations:
   - inventory
   - enderchest
+  - itemstorage # Requires item storage to be enabled, otherwise ignored.
 
 # Automatically thank a player for a purchase
 autoThanks: true
@@ -38,6 +39,21 @@ useGuiManager: true
 
 # If true, you will not be able to trade with players by right-clicking them, you will only be able to use /spt trade.
 disableRightClickTrading: false
+
+# Configure item storage, used for offline trading.
+# [BETA FEATURE]
+itemStorage:
+  enable: false # Enables storing product items and earnings in the product for offline trading.
+  productStorageLimit: -1 # Limits amount of an item that can be stored. -1 to disable.
+  notifyUncollectedEarningsOnLogin: true # Displays a notification when a player joins with uncollected earnings.
+
+# Configure behaviour of out of stock items. Invalid options are treated as showByDefault.
+# Supported options are:
+# showByDefault - Show as out of stock, but let the player toggle this.
+# hideByDefault - Hide when out of stock, but let the player toggle this.
+# show: Always show as out of stock.
+# hide: Always hide when out of stock.
+outOfStockBehaviour: showByDefault
 
 # Automatically toggle off while in combat
 autoCombatLock:
@@ -103,7 +119,7 @@ This is a list of worlds where players cannot trade.
 ## `stockLocations`
 **Type:** `string list`
 
-**Valid Options:** `inventory` and `enderchest`
+**Valid Options:** `inventory`, `enderchest` and `itemstorage`
 
 A list of locations where the plugin should look for the items the player is selling.
 
@@ -192,6 +208,38 @@ Enables/disables the GUI product manager.
 **Type:** `boolean`
 
 If true, players will not be able to trade with players by right-clicking them and only be able to use /spt trade.
+
+## `itemStorage`
+**Type:** `configuration section`
+
+_**This feature is in beta.**_
+
+Configures item storage, used for offline trading.
+
+### `enable`
+**Type:** `boolean`
+
+If item storage is enabled or not.
+
+### `productStorageLimit`
+**Type:** `int`
+
+The maximum amount of a product that can be stored. `-1` to allow unlimited.
+
+### `notifyUncollectedEarningsOnLogin`
+**Type:** `boolean`
+
+If a notification should be sent to the player when they join with uncollected earnings.
+
+## `outOfStockBehaviour`
+**Type:** `string`
+
+**Valid Options:** `showByDefault`, `hideByDefault`, `show` and `hide`.
+
+* `showByDefault`: Out of stock items are by default shown as out of stock in the trade list. The player can override this per-item.
+* `hideByDefault`: Out of stock items are by default hidden from the trade list. The player can override this per-item.
+* `show`: Out of stock items are always shown as out of stock in the trade list. The player cannot override this.
+* `hide`: Out of stock items are always hidden from the trade list. The player cannot override this.
 
 ## `autoCombatLock`
 **Type:** `configuration section`
