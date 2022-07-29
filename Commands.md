@@ -15,3 +15,9 @@
 | /spt releasecombatlock | Turn off the combat lock early |
 | /spt discount &lt;id&gt; [amount] | Sets the discount of a product |
 | /spt openguifor &lt;username&gt;| Opens the GUI for a user |
+| /spt preview | Previews your trade list |
+| /spt priority &lt;id&gt; [amount] | Set the priority of a product |
+| /spt deposit &lt;id&gt; | Deposits the item you are holding in your hand into item storage for a product |
+| /spt withdraw &lt;id&gt; [limit] | Withdraws at most _limit_ of a product's item storage |
+| /spt collect [id] | Collect all or just a specific product's earnings |
+| /spt hidewhenout &lt;id&gt; &lt;yes|no|true|false&gt; | If the item should be hidden when out of stock or shown as out of stock |
