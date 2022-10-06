@@ -104,6 +104,7 @@ _Don't forget to make a backup of your config!_
 | Version number: | [version number] |
 | Minecraft versions: | The Minecraft versions supported by the plugin. |
 | Loaders: | Bukkit, Spigot, Paper, Purpur |
+| Featured: | false |
 
 ## Modrinth Change Log
 ```markdown
