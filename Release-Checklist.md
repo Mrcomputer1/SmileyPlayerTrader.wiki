@@ -121,7 +121,9 @@ _Don't forget to make a backup of your config!_
 <!-- Only include this section when the configuration file has changed. -->
 # Updating Config
 _Don't forget to make a backup of your config!_
+
 **Option 1:** Look at [config.yml](https://github.com/Mrcomputer1/SmileyPlayerTrader/blob/v[version number]/src/main/resources/config.yml) and set the settings you want in your config.yml.
+
 **Option 2:** Rename your config.yml and restart/reload your server and then re-apply your settings to the new config.yml and restart/reload the server again to apply them.
 ```
 
