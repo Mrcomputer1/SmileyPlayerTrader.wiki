@@ -15,7 +15,25 @@ stockLocations:
   - itemstorage # Requires item storage to be enabled, otherwise ignored.
 
 # Automatically thank a player for a purchase
-autoThanks: true
+autoThanks:
+  # Supported modes are:
+  # - player_chat: Send a message as the player in chat.
+  # -     * may break on some versions of Paper, if the message contains colour or other formatting.
+  # -     * does not work while the store player is offline.
+  # - system_chat: Send a server message.
+  # -     * works while the store player is offline.
+  # - none: Disable autoThanks.
+  mode: system_chat
+  # Choose the message to send.
+  # - Use "default" for the default message.
+  # - Or, specify your own message, with colour codes accepted (example: &a for green).
+  # Custom message replacements:
+  # - %CUSTOMER% - The player that made the purchased.
+  # - %MERCHANT% - The player that was purchased from.
+  # Default messages are these:
+  # - player_chat: "&aThanks for your purchase, %CUSTOMER%"
+  # - system_chat: "&a[%MERCHANT%]: Thanks for your purchase, %CUSTOMER%"
+  message: "default"
 
 # Selected language (see the languages folder for a list of languages (or make your own inside that folder)
 currentLanguage: en_us
@@ -124,9 +142,29 @@ This is a list of worlds where players cannot trade.
 A list of locations where the plugin should look for the items the player is selling.
 
 ## `autoThanks`
-**Type:** `boolean`
+**Type:** `configuration section`
 
-Should the plugin automatically make the player say thanks in chat?
+**Note:** For compatibility with older versions, a `boolean` is also accepted. 
+
+Configures whether the plugin should and how it should send a automatic thanks message of behalf of the merchant.
+
+### `mode`
+**Type:** `string`
+
+**Valid Options:** `system_chat`, `player_chat`, `none`
+
+* System Chat: Send as a server message.
+* Player Chat: Send a message as the player.
+* None: Disable the feature.
+
+### `message`
+**Type:** `string`
+
+Use `default` for the default message or choose your own message. Colour code (`&a`) are supported.
+
+#### Replacement Strings
+* `%CUSTOMER%` - The player that made the purchased.
+* `%MERCHANT%` - The player that was purchased from.
 
 ## `currentLanguage`
 **Type:** `string`
