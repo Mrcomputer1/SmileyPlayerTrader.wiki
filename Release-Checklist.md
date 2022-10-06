@@ -11,9 +11,10 @@
 9. Update `versions.json` in the `gh-pages` branch.
 10. Update `bugs.json` in the `gh-pages` branch, for the bug fixed version (if applicable) and the new version.
 11. Post in `#releases` and, optionally, `#announcements` on Discord in the way specified [here](#discord-release).
-12. If any I18N string changes were made, update the localization section on BukkitDev.
-13. Update any wiki pages that might have become outdated.
-14. Once the BukkitDev update is approved, react :bukkit: on the release message on Discord.
+12. Upload the release to Modrinth in the way specified [here](#modrinth-release).
+13. If any I18N string changes were made, update the localization section on BukkitDev.
+14. Update any wiki pages that might have become outdated.
+15. Once the BukkitDev update is approved, react :bukkit: on the release message on Discord.
 
 # GitHub Release
 | Setting | Value |
@@ -48,7 +49,7 @@ _Don't forget to make a backup of your config!_
 |---------|-------|
 | Display Name: | Smiley Player Trader Version [version number] |
 | Release Type: | Release |
-| Supported Bukkit Versions: | The Minecraft versions supported by the plugin, currently 1.18, 1.17, 1.16 and 1.15. |
+| Supported Bukkit Versions: | The Minecraft versions supported by the plugin. |
 
 ## BukkitDev Change Log
 ```html
@@ -93,6 +94,34 @@ _Don't forget to make a backup of your config!_
 [I]Don't forget to make a backup of your config![/I]
 [B]Option 1:[/B] Look at [URL='https://github.com/Mrcomputer1/SmileyPlayerTrader/blob/v[version number]/src/main/resources/config.yml']config.yml[/URL] and set the settings you want in your config.yml.
 [B]Option 2:[/B] Rename your config.yml and restart/reload your server and then re-apply your settings to the new config.yml and restart/reload the server again to apply them.
+```
+
+# Modrinth Release
+| Setting | Value |
+|---------|-------|
+| Display Name: | Smiley Player Trader Version [version number] |
+| Release Channel: | Release |
+| Version number: | [version number] |
+| Minecraft versions: | The Minecraft versions supported by the plugin. |
+| Loaders: | Bukkit, Spigot, Paper, Purpur |
+
+## Modrinth Change Log
+```markdown
+# Change Log
+* a change (#123)
+* another change
+
+
+<!-- Below for normal updates only -->
+**Note: We recommend backing up your SPT database and configuration file, just in case. While it is unlikely something will go wrong, it is always a good idea to have backup.**
+<!-- Below for database changing updates only -->
+**Note: We recommend backing up your SPT database and configuration file, just in case. This version makes changes to the structure of the SPT database, if something unexpected, such as a power outage or server crash occurs, the database could be left in an inconsistent or corrupted state.**
+
+<!-- Only include this section when the configuration file has changed. -->
+# Updating Config
+_Don't forget to make a backup of your config!_
+**Option 1:** Look at [config.yml](https://github.com/Mrcomputer1/SmileyPlayerTrader/blob/v[version number]/src/main/resources/config.yml) and set the settings you want in your config.yml.
+**Option 2:** Rename your config.yml and restart/reload your server and then re-apply your settings to the new config.yml and restart/reload the server again to apply them.
 ```
 
 # Discord Release
