@@ -8,3 +8,4 @@
 | smileyplayertrader.others | OP | Able to adjust products of others |
 | smileyplayertrader.admin | OP | Update checker |
 | smileyplayertrader.guiothers | OP | Access to `/spt openguifor` |
+| smileyplayertrader.alltradeslist | Everyone | Access to `/spt all` |
