@@ -21,3 +21,6 @@
 | /spt withdraw &lt;id&gt; [limit] | Withdraws at most _limit_ of a product's item storage |
 | /spt collect [id] | Collect all or just a specific product's earnings |
 | /spt hidewhenout &lt;id&gt; &lt;yes\|no\|true\|false&gt; | If the item should be hidden when out of stock or shown as out of stock |
+| /spt all | See all available trades |
+| /spt purchaselimit &lt;id&gt; [limit] | Set purchase limit |
+| /spt purchasereset &lt;id&gt; | Resets purchase count for purchase limit |
