@@ -8,10 +8,10 @@
 6. Add the supported versions as labels to the current release's discussion.
 7. Upload the release to BukkitDev in the way specified [here](#bukkitdev-release).
 8. If you are Mrcomputer1, upload the release to SpigotMC in the way specified [here](#spigotmc-release), or if you are not Mrcomputer1, message him on Discord.
-9. Update `versions.json` in the `gh-pages` branch.
-10. Update `bugs.json` in the `gh-pages` branch, for the bug fixed version (if applicable) and the new version.
-11. Post in `#releases` and, optionally, `#announcements` on Discord in the way specified [here](#discord-release).
-12. Upload the release to Modrinth in the way specified [here](#modrinth-release).
+9. Upload the release to Modrinth in the way specified [here](#modrinth-release).
+10. Update `versions.json` in the `gh-pages` branch. For translation-only updates, see [here](#translation-only-update-json).
+11. Update `bugs.json` in the `gh-pages` branch, for the bug fixed version (if applicable) and the new version.
+12. Post in `#releases` and, optionally, `#announcements` on Discord in the way specified [here](#discord-release).
 13. If any I18N string changes were made, update the localization section on BukkitDev.
 14. Update any wiki pages that might have become outdated.
 15. Once the BukkitDev update is approved, react :bukkit: on the release message on Discord.
@@ -142,4 +142,15 @@ _Don't forget to make a backup of your config!_
 ## `#announcements` (only for new Minecraft versions, major bugs (such as, duplication glitches and item loss bugs) and larger new features)
 ```markdown
 <@&857206120099479562> [a message]
+```
+
+# Translation-only Update JSON
+```json
+"_languageOverrides": {
+  "(old version)": {
+    "languages": [
+      "(language code)"
+    ]
+  }
+}
 ```
