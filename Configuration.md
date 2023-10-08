@@ -178,7 +178,7 @@ Use `default` for the default message or choose your own message. Colour code (`
 
 Configures who the message is sent to.
 
-_Note: `mode: player_chat` is always `everyone`.
+_Note_: `mode: player_chat` is always `everyone`.
 
 #### Replacement Strings
 * `%CUSTOMER%` - The player that made the purchased.
@@ -270,7 +270,7 @@ If true, players will not be able to trade with players by right-clicking them a
 
 _**This feature is in beta.**_
 
-Configures item storage, used for offline trading.
+Configures item storage, this is required for offline trading. (Item storage is required for offline trading because it is the only item stock location that works for offline players.)
 
 ### `enable`
 **Type:** `boolean`
