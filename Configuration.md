@@ -327,6 +327,11 @@ List of items on the price quick selection row.
 
 The type of the item.
 
+### `amount`
+**Type:** `Integer`
+
+The default amount of this item.
+
 ## `priceSelectorMenu`
 **Type:** `configuration section`
 
@@ -357,6 +362,11 @@ Additional items to add to the main lists.
 
 The type of the item.
 
+#### `amount`
+**Type:** `Integer`
+
+The default amount of this item.
+
 ### `featuredItems`
 **Type:** `list of configuration sections`
 
@@ -366,6 +376,11 @@ List of items to display on the Featured tab.
 **Type:** `Bukkit Material Type`
 
 The type of the item.
+
+#### `amount`
+**Type:** `Integer`
+
+The default amount of this item.
 
 # `languages/`
 This folder contains all the translations for the plugin. The translation files are JSON files. They contain a key (the English version of the text contained in the code) and a value (the translated text).
