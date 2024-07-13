@@ -9,3 +9,4 @@
 | smileyplayertrader.admin | OP | Update checker |
 | smileyplayertrader.guiothers | OP | Access to `/spt openguifor` |
 | smileyplayertrader.alltradeslist | Everyone | Access to `/spt all` |
+| smileyplayertrader.unlimitedsupply | OP | Access to `/spt unlimitedsupply` |
