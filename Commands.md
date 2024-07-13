@@ -24,3 +24,4 @@
 | /spt all | See all available trades |
 | /spt purchaselimit &lt;id&gt; [limit] | Set purchase limit |
 | /spt purchasereset &lt;id&gt; | Resets purchase count for purchase limit |
+| /spt unlimitedsupply &lt;id&gt; | Admin option to toggle if unlimited supply is enabled for an item |
