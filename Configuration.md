@@ -82,6 +82,9 @@ itemStorage:
 # hide: Always hide when out of stock.
 outOfStockBehaviour: showByDefault
 
+# Configures if earnings are given for an item with the admin option unlimited supply enabled.
+doesUnlimitedSupplyEarn: true
+
 # Automatically toggle off while in combat
 autoCombatLock:
   enabled: true # Enables/Disables auto combat toggling
@@ -296,6 +299,11 @@ If a notification should be sent to the player when they join with uncollected e
 * `hideByDefault`: Out of stock items are by default hidden from the trade list. The player can override this per-item.
 * `show`: Out of stock items are always shown as out of stock in the trade list. The player cannot override this.
 * `hide`: Out of stock items are always hidden from the trade list. The player cannot override this.
+
+## `doesUnlimitedSupplyEarn`
+**Type:** `boolean`
+
+Configures if earnings are given for an item with the admin option unlimited supply enabled.
 
 ## `autoCombatLock`
 **Type:** `configuration section`
