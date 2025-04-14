@@ -68,7 +68,6 @@ useGuiManager: true
 disableRightClickTrading: false
 
 # Configure item storage, used for offline trading.
-# [BETA FEATURE]
 itemStorage:
   enable: false # Enables storing product items and earnings in the product for offline trading.
   productStorageLimit: -1 # Limits amount of an item that can be stored. -1 to disable.
@@ -84,6 +83,19 @@ outOfStockBehaviour: showByDefault
 
 # Configures if earnings are given for an item with the admin option unlimited supply enabled.
 doesUnlimitedSupplyEarn: true
+
+# Configures if a notification is sent to the server when a player creates a new trade.
+# - "false" indicates no message should be sent.
+# - "default" indicates the default message should be sent ("&a%MERCHANT% is now selling %ITEM_TYPE%.")
+# - Any other value indicates a custom message to be sent. You can use colour codes and these replacements:
+# -   * %MERCHANT% - The name of the player with the trade.
+# -   * %ITEM_TYPE% - The type of the item the player is selling.
+sendNotificationOnNewTrade: "false"
+
+# Configures if Vault is used to check permissions of offline players when attempting to trade with them.
+# Disable this if you have Vault but don't have a permission plugin or the one you have doesn't support offline players.
+# If disabled, the default permission value will be used instead. For "smileyplayertrader.merchant", this is "allow".
+disableVaultOfflinePermissionChecking: false
 
 # Automatically toggle off while in combat
 autoCombatLock:
@@ -271,8 +283,6 @@ If true, players will not be able to trade with players by right-clicking them a
 ## `itemStorage`
 **Type:** `configuration section`
 
-_**This feature is in beta.**_
-
 Configures item storage, this is required for offline trading. (Item storage is required for offline trading because it is the only item stock location that works for offline players.)
 
 ### `enable`
@@ -299,6 +309,26 @@ If a notification should be sent to the player when they join with uncollected e
 * `hideByDefault`: Out of stock items are by default hidden from the trade list. The player can override this per-item.
 * `show`: Out of stock items are always shown as out of stock in the trade list. The player cannot override this.
 * `hide`: Out of stock items are always hidden from the trade list. The player cannot override this.
+
+## `sendNotificationOnNewTrade`
+**Type:** `string`
+
+**Valid Options:** `false`, `default` or a custom message.
+
+Configures if a notification is sent to the server when a player creates a new trade.
+
+- `false` indicates no message should be sent.
+- `default` indicates the default message should be sent (`&a%MERCHANT% is now selling %ITEM_TYPE%.`)
+- Any other value indicates a custom message to be sent. You can use colour codes and these replacements:
+  - `%MERCHANT%` - The name of the player with the trade.
+  - `%ITEM_TYPE%` - The type of the item the player is selling.
+
+## `disableVaultOfflinePermissionChecking`
+**Type:** `boolean`
+
+Configures if Vault is used to check permissions of offline players when attempting to trade with them. Disable this if you have Vault but don't have a permission plugin or the one you have doesn't support offline players.
+
+If disabled, the default permission value will be used instead. For "smileyplayertrader.merchant", this is "allow".
 
 ## `doesUnlimitedSupplyEarn`
 **Type:** `boolean`
