@@ -5,8 +5,12 @@ This is the main configuration file of the plugin.
 # Smiley Player Trader Configuration
 # Configuration Documentation: https://github.com/Mrcomputer1/SmileyPlayerTrader/wiki/Configuration
 
-# A list of worlds where you cannot trade with players.
-disabledWorlds: []
+# Configures worlds that players can or can't trade in.
+allowedWorlds:
+  # Either blacklist (players must not be in this world to trade) or whitelist (players must be in this to trade).
+  mode: blacklist
+  # List of worlds.
+  worlds: []
 
 # A list of sources for products
 stockLocations:
@@ -153,10 +157,22 @@ priceSelectorMenu:
     - type: NETHERITE_INGOT
 ```
 
-## `disabledWorlds`
+## `allowedWorlds`
+**Type:** `configuration section`
+
+Configures what worlds trading is or isn't allowed in.
+
+### `mode`
+**Type:** `string`
+
+**Valid Options:** `blacklist`, `whitelist`
+
+If set to `blacklist`, `worlds` is treated as a list of worlds that players cannot trade in. If set to `whitelist`, `worlds` is treated as the list of worlds a player can trade in.
+
+### `worlds`
 **Type:** `string list`
 
-This is a list of worlds where players cannot trade.
+This is a list of worlds that is treated as described in `allowedWorlds.mode`
 
 ## `stockLocations`
 **Type:** `string list`
@@ -419,6 +435,13 @@ The type of the item.
 **Type:** `Integer`
 
 The default amount of this item.
+
+## `disabledWorlds`
+**Deprecated:** This option is no longer recommended. Instead, use `allowedWorlds.worlds` with `allowedWorlds.mode` set to `blacklist`.
+
+**Type:** `string list`
+
+This is a list of worlds where players cannot trade.
 
 # `languages/`
 This folder contains all the translations for the plugin. The translation files are JSON files. They contain a key (the English version of the text contained in the code) and a value (the translated text).
