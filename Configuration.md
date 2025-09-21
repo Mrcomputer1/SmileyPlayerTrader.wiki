@@ -88,6 +88,12 @@ outOfStockBehaviour: showByDefault
 # Configures if earnings are given for an item with the admin option unlimited supply enabled.
 doesUnlimitedSupplyEarn: true
 
+# Configures how the cost items are compared when purchasing.
+# Supported options are:
+# strict - The cost item must match the item provided by the player exactly.
+# vanilla - Item data is ignored on the item provided by the player when the cost item has no item data. This matches vanilla's trading behaviour.
+purchaseCostComparison: strict
+
 # Configures if a notification is sent to the server when a player creates a new trade.
 # - "false" indicates no message should be sent.
 # - "default" indicates the default message should be sent ("&a%MERCHANT% is now selling %ITEM_TYPE%.")
@@ -338,6 +344,7 @@ Configures if a notification is sent to the server when a player creates a new t
 - Any other value indicates a custom message to be sent. You can use colour codes and these replacements:
   - `%MERCHANT%` - The name of the player with the trade.
   - `%ITEM_TYPE%` - The type of the item the player is selling.
+  - `%ITEM_NAME%` - The name of the item the player is selling.
 
 ## `disableVaultOfflinePermissionChecking`
 **Type:** `boolean`
@@ -350,6 +357,16 @@ If disabled, the default permission value will be used instead. For "smileyplaye
 **Type:** `boolean`
 
 Configures if earnings are given for an item with the admin option unlimited supply enabled.
+
+## `purchaseCostComparison`
+**Type:** `string`
+
+**Valid Options:** `strict` and `vanilla`.
+
+Configures how the cost items are compared when purchasing.
+
+* `strict`: The cost item must match the item provided by the player exactly.
+* `vanilla`: Item data is ignored on the item provided by the player when the cost item has no item data. This matches vanilla's trading behaviour.\
 
 ## `autoCombatLock`
 **Type:** `configuration section`
