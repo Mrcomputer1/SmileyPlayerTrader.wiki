@@ -100,6 +100,7 @@ purchaseCostComparison: strict
 # - Any other value indicates a custom message to be sent. You can use colour codes and these replacements:
 # -   * %MERCHANT% - The name of the player with the trade.
 # -   * %ITEM_TYPE% - The type of the item the player is selling.
+# -   * %ITEM_NAME% - The name of the item the player is selling.
 sendNotificationOnNewTrade: "false"
 
 # Configures if Vault is used to check permissions of offline players when attempting to trade with them.
@@ -150,6 +151,8 @@ priceSelectorMenu:
     - ENCHANTED_BOOK
     - WRITTEN_BOOK
     - FILLED_MAP
+    - TEST_BLOCK
+    - TEST_INSTANCE_BLOCK
     - "%SPAWN_EGGS%" # All spawn eggs.
   # Additional items that should be added to the main list
   extraItems: []
