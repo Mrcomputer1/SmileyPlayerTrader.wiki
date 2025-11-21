@@ -18,6 +18,9 @@ stockLocations:
   - enderchest
   - itemstorage # Requires item storage to be enabled, otherwise ignored.
 
+# Require that the stock be retrieved from only one location, and not spread out across many locations.
+useOnlyOneStockLocation: false
+
 # Automatically thank a player for a purchase
 autoThanks:
   # Supported modes are:
@@ -189,6 +192,11 @@ This is a list of worlds that is treated as described in `allowedWorlds.mode`
 **Valid Options:** `inventory`, `enderchest` and `itemstorage`
 
 A list of locations where the plugin should look for the items the player is selling.
+
+## `useOnlyOneStockLocation`
+**Type:** `boolean`
+
+Require that the stock be retrieved from only one location, and not spread out across many locations.
 
 ## `autoThanks`
 **Type:** `configuration section`
