@@ -2,6 +2,7 @@
 |---------|------|
 | /spt | Open the GUI if enabled, otherwise shows version information |
 | /spt help | In game help |
+| /spt create ... | Create a new product in a single command. (Run `/spt create` in-game for full usage) |
 | /spt add [username] | Create a new product, username is only available if you have permission |
 | /spt list [username] | List a product, username is only available if you have permission |
 | /spt setcost &lt;id&gt; [material] [count] | Set the cost, hold the item or set the material and count |
@@ -25,3 +26,4 @@
 | /spt purchaselimit &lt;id&gt; [limit] | Set purchase limit |
 | /spt purchasereset &lt;id&gt; | Resets purchase count for purchase limit |
 | /spt unlimitedsupply &lt;id&gt; | Admin option to toggle if unlimited supply is enabled for an item |
+| /spt reload | Reload the plugin's configuration |
