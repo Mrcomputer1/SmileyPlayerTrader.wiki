@@ -10,3 +10,4 @@
 | smileyplayertrader.guiothers | OP | Access to `/spt openguifor` |
 | smileyplayertrader.alltradeslist | Everyone | Access to `/spt all` |
 | smileyplayertrader.unlimitedsupply | OP | Access to `/spt unlimitedsupply` |
+| smileyplayertrader.reload | OP | Reload the configuration. |
