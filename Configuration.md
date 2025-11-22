@@ -17,6 +17,8 @@ stockLocations:
   - inventory
   - enderchest
   - itemstorage # Requires item storage to be enabled, otherwise ignored.
+#  - shulkerbox # Take items from Shulker Boxes in inventory. Doesn't receive earnings.
+#  - shulkerbox_enderchest # Take items from Shulker Boxes in ender chests. Doesn't receive earnings.
 
 # Require that the stock be retrieved from only one location, and not spread out across many locations.
 useOnlyOneStockLocation: false
@@ -90,6 +92,9 @@ outOfStockBehaviour: showByDefault
 
 # Configures if earnings are given for an item with the admin option unlimited supply enabled.
 doesUnlimitedSupplyEarn: true
+
+# When using the "/spt create" command, require the item be in the player's hand.
+requireItemInHandWhileUsingCreateCommand: false
 
 # Configures how the cost items are compared when purchasing.
 # Supported options are:
@@ -189,7 +194,7 @@ This is a list of worlds that is treated as described in `allowedWorlds.mode`
 ## `stockLocations`
 **Type:** `string list`
 
-**Valid Options:** `inventory`, `enderchest` and `itemstorage`
+**Valid Options:** `inventory`, `enderchest`, `itemstorage`, `shulkerbox` and `shulkerbox_enderchest`
 
 A list of locations where the plugin should look for the items the player is selling.
 
@@ -368,6 +373,11 @@ If disabled, the default permission value will be used instead. For "smileyplaye
 **Type:** `boolean`
 
 Configures if earnings are given for an item with the admin option unlimited supply enabled.
+
+## `requireItemInHandWhileUsingCreateCommand`
+**Type:** `boolean`
+
+Configures if the product item must be in the player's hand to use the `/spt create` command.
 
 ## `purchaseCostComparison`
 **Type:** `string`
