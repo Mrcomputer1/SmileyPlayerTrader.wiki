@@ -6,7 +6,7 @@
 # Integrations
 * [Placeholders](Placeholders)
 * [WorldGuard Flags](WorldGuard-Flags)
-* [Item Integrations](Item-Integrations)
+* [Item Integrations](Item-Integration)
 
 # Developers
 * [Release Checklist](Release-Checklist)
