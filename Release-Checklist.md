@@ -135,8 +135,8 @@ _Don't forget to make a backup of your config!_
 
 [a message]
 
-**Full Change Log:** https://github.com/Mrcomputer1/SmileyPlayerTrader/releases/tag/v[version number]
-**Download:** https://github.com/Mrcomputer1/SmileyPlayerTrader/releases/download/v[version number]/SmileyPlayerTrader-[version number].jar
+**Full Change Log:** <https://github.com/Mrcomputer1/SmileyPlayerTrader/releases/tag/v[version number]>
+**Download:** <https://github.com/Mrcomputer1/SmileyPlayerTrader/releases/download/v[version number]/SmileyPlayerTrader-[version number].jar>
 ```
 
 ## `#announcements` (only for new Minecraft versions, major bugs (such as, duplication glitches and item loss bugs) and larger new features)
