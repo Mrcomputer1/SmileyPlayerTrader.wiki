@@ -53,7 +53,7 @@ autoThanks:
   # - player_chat: "everyone".
   target: everyone
 
-# Selected language (see the languages folder for a list of languages (or make your own inside that folder)
+# Selected language (see the languages folder for a list of languages (or make your own inside that folder))
 currentLanguage: en_us
 
 # Database
@@ -69,6 +69,11 @@ database:
 
 # Check for updates
 checkForUpdates: true
+
+# Check for known bugs and warn you about them
+checkForBugs:
+  check: false # Checks for known bugs, and warns you about them
+  disable: false # Disables the plugin automatically if a possibly bad bug (such as a duplication bug) is found
 
 # Enables/Disables the GUI Manager
 useGuiManager: true
@@ -111,6 +116,22 @@ purchaseCostComparison: strict
 # -   * %ITEM_NAME% - The name of the item the player is selling.
 sendNotificationOnNewTrade: "false"
 
+# Commands that are executed as the server when a player trades.
+# Supported replacements are these:
+#   * %MERCHANT%: The name of the player with the trade.
+#   * %CUSTOMER%: The name of the player that traded.
+#   * %PRODUCT_TYPE%: The type of the item the player is selling.
+#   * %PRODUCT_NAME%: The name of the item the player is selling, or the type if no custom name.
+#   * %PRODUCT_AMOUNT%: The amount of the item that the player is selling.
+#   * %COST_TYPE%: The type of the primary cost item.
+#   * %COST_NAME%: The name of the primary cost item, or the type if no custom name.
+#   * %COST_AMOUNT%: The amount of the primary cost item.
+#   * %ONLY_IF_NO_COST2%: Makes the command only run if there is no secondary cost, replaced with nothing.
+#   * %COST2_TYPE%: The type of the secondary cost item. (If no secondary cost, the command isn't executed.)
+#   * %COST2_NAME%: The name of the secondary cost item, or the type if no custom name. (If no secondary cost, the command isn't executed.)
+#   * %COST2_AMOUNT%: The amount of the secondary cost item. (If no secondary cost, the command isn't executed.)
+onTradeCompleteCommands: []
+
 # Configures if Vault is used to check permissions of offline players when attempting to trade with them.
 # Disable this if you have Vault but don't have a permission plugin or the one you have doesn't support offline players.
 # If disabled, the default permission value will be used instead. For "smileyplayertrader.merchant", this is "allow".
@@ -121,6 +142,11 @@ autoCombatLock:
   enabled: true # Enables/Disables auto combat toggling
   combatLockLength: 30 # Combat lock length (in seconds)
   neverShowNotice: false # Enables/Disables the toggle notice (if this is false, the players can choose for themselves)
+
+# Configures a cooldown period between trades
+cooldown:
+  enabled: false # Enable/Disables cooldown (by default, it is disabled)
+  seconds: 10 # Cooldown time between trades (in seconds)
 
 # Configure items in the quick selection on the Set Cost screen. You can have up to 6 items.
 priceQuickSelection:
@@ -136,7 +162,7 @@ priceSelectorMenu:
   # Configure items that should be automatically added to the "All", "Blocks" and "Items" list
   automaticAdd:
     vanilla: true
-  # Automatically added vanilla items that should not be shown, defaults to /give-only items.
+  # Automatically added vanilla items that should not be shown, defaults to /give-only and some non-survival items.
   hiddenItems:
     - BARRIER
     - COMMAND_BLOCK
@@ -362,6 +388,24 @@ Configures if a notification is sent to the server when a player creates a new t
   - `%ITEM_TYPE%` - The type of the item the player is selling.
   - `%ITEM_NAME%` - The name of the item the player is selling.
 
+## `onTradeCompleteCommands`
+**Type:** `string list`
+
+A list of commands that will be executed as the console when a player completes a trade.
+
+The following replacements are available:
+- `%MERCHANT%`: The name of the player with the trade.
+- `%CUSTOMER%`: The name of the player that traded.
+- `%PRODUCT_TYPE%`: The type of the item the player is selling.
+- `%PRODUCT_NAME%`: The name of the item the player is selling, or the type if no custom name.
+- `%PRODUCT_AMOUNT%`: The amount of the item that the player is selling.
+- `%COST_TYPE%`: The type of the primary cost item.
+- `%COST_NAME%`: The name of the primary cost item, or the type if no custom name.
+- `%COST_AMOUNT%`: The amount of the primary cost item.
+- `%ONLY_IF_NO_COST2%`: Makes the command only run if there is no secondary cost, replaced with nothing.- %COST2_TYPE%: The type of the secondary cost item. (If no secondary cost, the command isn't executed.)
+- `%COST2_NAME%`: The name of the secondary cost item, or the type if no custom name. (If no secondary cost, the command isn't executed.)
+- `%COST2_AMOUNT%`: The amount of the secondary cost item. (If no secondary cost, the command isn't executed.)
+
 ## `disableVaultOfflinePermissionChecking`
 **Type:** `boolean`
 
@@ -408,6 +452,21 @@ Controls how many seconds you are locked for.
 **Type:** `boolean`
 
 Should the notice informing the player that combat locking was enabled and how to disable it early be shown? This message is only shown to the player once.
+
+## `cooldown`
+**Type:** `configuration section`
+
+Settings relating to trade cooldown. This is disabled by default.
+
+### `enabled`
+**Type:** `boolean`
+
+Enables/disables a cooldown period between trades.
+
+### `seconds`
+**Type:** `int`
+
+Controls how many seconds the cooldown period is. Grant the `smileyplayertrader.bypasscooldown` permission to players who shouldn't be subject to the cooldown period.
 
 ## `priceQuickSelection`
 **Type:** `list of configuration sections`
