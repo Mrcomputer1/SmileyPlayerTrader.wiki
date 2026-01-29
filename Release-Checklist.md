@@ -40,7 +40,7 @@ Upload the JAR to the release.
 <!-- Only include this section when the configuration file has changed. -->
 # Updating Config
 _Don't forget to make a backup of your config!_
-**Option 1:** Look at [config.yml](src/main/resources/config.yml) and set the settings you want in your config.yml.
+**Option 1:** Look at the reference [config.yml](src/main/resources/config.yml) and set the settings you want in your config.yml.
 **Option 2:** Rename your config.yml and restart/reload your server and then re-apply your settings to the new config.yml and restart/reload the server again to apply them.
 ```
 
@@ -67,7 +67,7 @@ _Don't forget to make a backup of your config!_
 <!-- Only include this section when the configuration file has changed. -->
 <em>Don't forget to make a backup of your config!</em>
 <h2><strong>Updating Config</strong></h2>
-<p><strong>Option 1:&nbsp;</strong>Look at <a href="https://github.com/Mrcomputer1/SmileyPlayerTrader/blob/v[version number]/src/main/resources/config.yml" rel="nofollow">config.yml</a> and set the settings you want in your config.yml.</p>
+<p><strong>Option 1:&nbsp;</strong>Look at the reference <a href="https://github.com/Mrcomputer1/SmileyPlayerTrader/blob/v[version number]/src/main/resources/config.yml" rel="nofollow">config.yml</a> and set the settings you want in your config.yml.</p>
 <p><strong>Option 2:&nbsp;</strong>Rename your config.yml and restart/reload your server and then re-apply your settings to the new config.yml and restart/reload the server again to apply them.</p>
 ```
 
@@ -92,7 +92,7 @@ _Don't forget to make a backup of your config!_
 
 [SIZE=6][B]Updating Config[/B][/SIZE]
 [I]Don't forget to make a backup of your config![/I]
-[B]Option 1:[/B] Look at [URL='https://github.com/Mrcomputer1/SmileyPlayerTrader/blob/v[version number]/src/main/resources/config.yml']config.yml[/URL] and set the settings you want in your config.yml.
+[B]Option 1:[/B] Look at the reference [URL='https://github.com/Mrcomputer1/SmileyPlayerTrader/blob/v[version number]/src/main/resources/config.yml']config.yml[/URL] and set the settings you want in your config.yml.
 [B]Option 2:[/B] Rename your config.yml and restart/reload your server and then re-apply your settings to the new config.yml and restart/reload the server again to apply them.
 ```
 
@@ -122,7 +122,7 @@ _Don't forget to make a backup of your config!_
 # Updating Config
 _Don't forget to make a backup of your config!_
 
-**Option 1:** Look at [config.yml](https://github.com/Mrcomputer1/SmileyPlayerTrader/blob/v[version number]/src/main/resources/config.yml) and set the settings you want in your config.yml.
+**Option 1:** Look at the reference [config.yml](https://github.com/Mrcomputer1/SmileyPlayerTrader/blob/v[version number]/src/main/resources/config.yml) and set the settings you want in your config.yml.
 
 **Option 2:** Rename your config.yml and restart/reload your server and then re-apply your settings to the new config.yml and restart/reload the server again to apply them.
 ```
