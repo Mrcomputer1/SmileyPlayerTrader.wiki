@@ -460,7 +460,9 @@ Controls how trades consisting entirely of the same item are handled.
 When enabled, trades consisting of the same item are blocked.
 
 ### `quantityMode`
-**Type:** ``
+**Type:** `string`
+
+**Valid Options:** `ignore`, `=`, `<`, `>`, `!=`, `<=`, `>=`
 
 Determines how the quantity of the product/cost items are considered matching.
 
